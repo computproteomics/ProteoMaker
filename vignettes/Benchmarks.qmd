@@ -5,6 +5,7 @@ format:
     toc: true
     toc-depth: 3
     toc-location: left
+    embed-resources: true    
 editor: visual
 ---
 
