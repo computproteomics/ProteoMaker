@@ -6,6 +6,8 @@ format:
     toc-depth: 3
     toc-location: left
     code-fold: true
+    embed-resources: true
+    mermaid-format: svg
 editor: visual
 ---
 

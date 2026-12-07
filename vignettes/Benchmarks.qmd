@@ -5,7 +5,8 @@ format:
     toc: true
     toc-depth: 3
     toc-location: left
-    embed-resources: true    
+    embed-resources: true
+    mermaid-format: svg
 editor: visual
 ---
 
